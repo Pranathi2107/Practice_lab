@@ -1,0 +1,9 @@
+# To-Do List Manager
+
+A simple command-line application developed using Python.
+
+## Features
+- Add tasks
+- View tasks
+- Delete tasks
+- Mark tasks as completed
