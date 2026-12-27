@@ -4,7 +4,7 @@ tasks = []
 
 def add_task():
     task = input("Enter a task: ")
-    tasks.append(taskk)
+    tasks.append(task)
     print("Task added successfully!")
 
 def view_tasks():
