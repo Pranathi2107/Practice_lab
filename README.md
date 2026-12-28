@@ -9,3 +9,5 @@ A simple command-line application developed using Python.
 - Mark tasks as completed
 Testing commit message hook
 #Initial changes on main for rebase practice.
+Another update on main branch.
+
