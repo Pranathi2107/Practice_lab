@@ -10,4 +10,4 @@ A simple command-line application developed using Python.
 Testing commit message hook
 #Initial changes on main for rebase practice.
 Another update on main branch.
-
+Added first feature branch update.
