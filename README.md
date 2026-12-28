@@ -8,3 +8,4 @@ A simple command-line application developed using Python.
 - Delete tasks
 - Mark tasks as completed
 Testing commit message hook
+#Initial changes on main for rebase practice.
